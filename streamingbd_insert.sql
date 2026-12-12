@@ -142,7 +142,7 @@ insert into evaluation (id_profil, id_film, note, commentaire, date_evaluation)
 values (1, 1, 5, 'Magnifique, l''atmosphère est saisissante.', '2024-02-03'),
        (3, 1, 4, null, '2024-04-11'),
        (3, 2, 5, 'Effets spéciaux impressionnants.', '2024-05-20'),
-       (4, 2, 3, 'Un peu long au milieu.', '2024-01-08'),
+       (4, 2, 2, 'Un peu long au milieu.', '2024-01-08'),
        (2, 3, 5, 'Mon film préféré!', '2024-03-15'),
        (5, 3, 4, null, '2025-01-02'),
        (7, 4, 2, 'Pas mon genre d''humour.', '2025-07-14'),
